@@ -6,7 +6,7 @@ Rehberde kod yok. Her başlık "ne", "neden" ve "nasıl kontrol ederim" sorular�
 
 > Bu rehber eğitim amaçlıdır, hukuki görüş değildir. Yükümlülüğünüzü yürürlükteki metinden ve ilgili kurumdan teyit edin.
 
-Son güncelleme: 2026-10-26
+Son güncelleme: 2026-11-25
 
 ---
 
@@ -30,6 +30,7 @@ Son güncelleme: 2026-10-26
 16. Sık yapılan 12 hata
 17. Kontrol listesi (20 madde)
 18. Resmî kaynaklar
+19. Makaleler
 
 ---
 
@@ -98,6 +99,8 @@ Ekran okuyucu bir görseli göremez; görselin alternatif metnini (alt metin) ok
 - **Grafik ve tablo görseli:** Kısa alt metin + yanında ya da altında verinin metin özeti.
 
 Haber sitelerinde fotoğrafın altındaki "Fotoğraf: AA" gibi kaynak bilgisi alt metin değildir; alt metin fotoğrafta ne olduğunu anlatır.
+
+Örneklerle ayrıntılı anlatım: [Görsellerde alternatif metin nasıl yazılır?](docs/gorsellerde-alternatif-metin.md)
 
 ## 5. Renk ve kontrast
 
@@ -259,6 +262,10 @@ Gerçek durumu yansıtmayan "sitemiz tamamen erişilebilirdir" beyanı, hiç bey
 - Resmî Gazete — 2025/10 sayılı Cumhurbaşkanlığı Genelgesi (21.06.2025): https://www.resmigazete.gov.tr/eskiler/2025/06/20250621-17.pdf
 - Aile ve Sosyal Hizmetler Bakanlığı — Genelge duyurusu: https://aile.gov.tr/eyhgm/haberler/web-siteleri-ve-mobil-uygulamalarin-erisilebilirligi-cumhurbaskanligi-genelgesi-yayimlandi/
 - Avrupa Birliği — Avrupa Erişilebilirlik Yasası (Direktif 2019/882): https://eur-lex.europa.eu/eli/dir/2019/882/oj
+
+## 19. Makaleler
+
+- [Görsellerde alternatif metin nasıl yazılır? Örneklerle rehber](docs/gorsellerde-alternatif-metin.md) — beş görsel türü, sık yapılan 10 hata ve kontrol listesi
 
 ---
 
