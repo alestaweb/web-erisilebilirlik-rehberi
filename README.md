@@ -6,7 +6,7 @@ Rehberde kod yok. Her başlık "ne", "neden" ve "nasıl kontrol ederim" sorular�
 
 > Bu rehber eğitim amaçlıdır, hukuki görüş değildir. Yükümlülüğünüzü yürürlükteki metinden ve ilgili kurumdan teyit edin.
 
-Son güncelleme: 2026-11-25
+Son güncelleme: 2026-12-02
 
 ---
 
@@ -265,6 +265,7 @@ Gerçek durumu yansıtmayan "sitemiz tamamen erişilebilirdir" beyanı, hiç bey
 
 ## 19. Makaleler
 
+- [Formlarda etiket ve hata mesajı: herkesin doldurabildiği form nasıl yapılır?](docs/formlarda-etiket-ve-hata-mesaji.md) — etiket, ipucu, hata mesajı, odak ve 10 sık hata
 - [Görsellerde alternatif metin nasıl yazılır? Örneklerle rehber](docs/gorsellerde-alternatif-metin.md) — beş görsel türü, sık yapılan 10 hata ve kontrol listesi
 
 ---
