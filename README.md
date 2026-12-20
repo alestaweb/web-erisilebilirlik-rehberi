@@ -6,7 +6,7 @@ Rehberde kod yok. Her başlık "ne", "neden" ve "nasıl kontrol ederim" sorular�
 
 > Bu rehber eğitim amaçlıdır, hukuki görüş değildir. Yükümlülüğünüzü yürürlükteki metinden ve ilgili kurumdan teyit edin.
 
-Son güncelleme: 2026-12-18
+Son güncelleme: 2026-12-20
 
 ---
 
@@ -265,6 +265,7 @@ Gerçek durumu yansıtmayan "sitemiz tamamen erişilebilirdir" beyanı, hiç bey
 
 ## 19. Makaleler
 
+- [Sayfa başlıkları (h1–h6): doğru sıra ve 12 sık hata](docs/baslik-yapisi-12-hata.md) — tek h1, seviye atlamama, sahte başlıklar, kontrol listesi
 - [Renk kontrastı: yazılarınız okunuyor mu? Ölçüm ve 12 sık hata](docs/renk-kontrasti-12-hata.md) — 4,5:1 ve 3:1 eşikleri, ölçüm yolları, kontrol listesi
 - [Klavye ile gezinme: sitenizi fare olmadan deneyin ve 12 sık hata](docs/klavye-ile-gezinme-12-hata.md) — 5 dakikalık deneme, odak çizgisi, klavye tuzağı ve kontrol listesi
 - [Formlarda etiket ve hata mesajı: herkesin doldurabildiği form nasıl yapılır?](docs/formlarda-etiket-ve-hata-mesaji.md) — etiket, ipucu, hata mesajı, odak ve 10 sık hata
